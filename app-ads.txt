@@ -6474,8 +6474,17 @@ eskimi.com, 2020000813, RESELLER
 eskimi.com, 2020001228, RESELLER
 eskimi.com, 2020001323, RESELLER
 eskimi.com, 22950519347, RESELLER
+#=== EssentiAds Nov 21, 2026
 essentiads.com, 32d9f147, DIRECT
 essentiads.com, 32d9f147, RESELLER
+toponad.com,16aeaeeab92738,RESELLER,1d49fe424a1a456d
+pwr-games.com,843081,RESELLER
+triplelift.com,14805,RESELLER,6c33edb13117fd86
+antipodesdigital.com,ad0007,RESELLER
+adplify.ai,792996,RESELLER
+toponad.com,16aeaeeab92738,DIRECT,1d49fe424a1a456d
+media.net,8CU47UKG7,RESELLER
+#=== EssentiAds End
 evermont.io, 1012, RESELLER
 evermont.io, 1013, RESELLER
 evermont.io, 1014, RESELLER
@@ -7624,7 +7633,6 @@ tradplusad.com, e3ff5ce90c0386d6, DIRECT
 tradplusad.com, ec5187c7b68535db, DIRECT
 triplelift.com, 14702, RESELLER, 6c33edb13117fd86
 triplelift.com, 14747, RESELLER, 6c33edb13117fd86
-triplelift.com, 14805, RESELLER, 6c33edb13117fd86
 triplelift.com, 14814, RESELLER, 6c33edb13117fd86
 triplelift.com, 14829, RESELLER, 6c33edb13117fd86
 triplelift.com, 14922, RESELLER, 6c33edb13117fd88
@@ -9559,7 +9567,6 @@ pwr-games.com, 843072, RESELLER
 pwr-games.com, 843075, RESELLER
 pwr-games.com, 843076, RESELLER
 pwr-games.com, 843079, RESELLER
-pwr-games.com, 843081, RESELLER
 qntv.io, 7741225, RESELLER
 rediads.com, 1033229, RESELLER
 rediads.com, 1033233, RESELLER
