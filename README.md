@@ -10,7 +10,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ## Update app-ads.txt
 ```shell
 # platform.cas.ai -> Applications → APP-ADS status → Full file -> download to the `app-ads.txt/`  
-npm run app-ads:publish   # update → commit → release
+npm run app-ads:publish   # update → commit → release → clean app-ads.txt/
 ```
 
 
