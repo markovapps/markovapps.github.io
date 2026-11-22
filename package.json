@@ -10,7 +10,8 @@
 		"predeploy": "node validate-files.js",
 		"deploy": "npx gh-pages -d out --dotfiles",
 		"release": "npm run build && npm run deploy",
-		"app-ads-sync": "node scripts/app-ads-sync.mjs"
+		"app-ads:update": "node scripts/app-ads-update.mjs",
+		"app-ads:publish": "npm run app-ads:update && node scripts/app-ads-commit.mjs && npm run release"
 	},
 	"dependencies": {
 		"@nextui-org/button": "2.2.9",

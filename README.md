@@ -8,19 +8,10 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 ## Update app-ads.txt
-1. On platform.cas.ai (Applications → APP-ADS status → Full file) download the file
-   for the iOS and for the Android account and put both into the `app-ads.txt/` folder
-   (git-ignored). File names must contain `ios` / `android`.
-2. Run the sync — it replaces the CAS.ai section of `public/app-ads.txt`:
-   ```shell
-   npm run app-ads-sync
-   ```
-3. Commit and push `public/app-ads.txt`.
-4. Build & deploy:
-   ```shell
-   npm run release
-   ```
-
+```shell
+# platform.cas.ai -> Applications → APP-ADS status → Full file -> download to the `app-ads.txt/`  
+npm run app-ads:publish   # update → commit → release
+```
 
 
 ## 📝 Deploy to GitHub Pages

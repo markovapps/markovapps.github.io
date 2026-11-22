@@ -34,5 +34,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# CAS.ai files downloaded by hand for scripts/app-ads-sync.mjs
+# CAS.ai files downloaded by hand for scripts/app-ads-update.mjs
 /app-ads.txt/
